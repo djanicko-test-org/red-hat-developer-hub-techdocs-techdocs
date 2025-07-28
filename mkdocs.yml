@@ -1,0 +1,8 @@
+site_name: "red-hat-developer-hub-techdocs-techdocs"
+site_description: "Contains the techdocs for red-hat-developer-hub-techdocs"
+
+nav:
+  - Introduction: index.md
+
+plugins:
+  - techdocs-core
