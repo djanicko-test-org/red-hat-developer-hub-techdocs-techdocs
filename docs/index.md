@@ -1,6 +1,5 @@
 ## red-hat-developer-hub-techdocs-techdocs
 
-Contains the techdocs for red-hat-developer-hub-techdocs
 
 ## Getting started
 
