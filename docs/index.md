@@ -1,6 +1,6 @@
 ## red-hat-developer-hub-techdocs-techdocs
 
-Contains the techdocs for red-hat-developer-hub-techdocs
+${{ values.description }}
 
 ## Getting started
 
